@@ -10,7 +10,7 @@
 const price = 20;
 
 if (price > 10) {
-  const message = "Expensive";
+  var message = "Expensive";
 }
 
 console.log(message);

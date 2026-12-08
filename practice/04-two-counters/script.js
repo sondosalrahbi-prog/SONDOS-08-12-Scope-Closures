@@ -18,5 +18,13 @@ function makeCounter() {
     return count;
   };
 }
+const a = makeCounter();
+const b = makeCounter();
+
+console.log("A:" , a())
+console.log("A:" , a())
+console.log("B:" , b())
+console.log("A:" , a())
+
 
 // your code

@@ -11,3 +11,19 @@
 // 3
 
 // your code
+
+function makeCounter() {
+    let counter = 0;
+    return () => {
+        counter++;
+        return counter;
+    }
+
+}
+
+const count = makeCounter();
+console.log(count())
+console.log(count())
+console.log(count())
+
+

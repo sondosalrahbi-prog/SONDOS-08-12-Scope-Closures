@@ -1,7 +1,9 @@
 // Task 2: outerVariable (Easy)
 // Write a function that uses a variable from outside.
 //
-// - Write a function priceWithDiscount(price) that returns the price minus the discount. Use the variable discount from outside, do not pass it as a parameter.
+// - Write a function priceWithDiscount(price) that returns
+//  the price minus the discount. Use the variable discount 
+// from outside, do not pass it as a parameter.
 // - Log priceWithDiscount(100).
 // - Change discount to 0.2 and log priceWithDiscount(100) again.
 //
@@ -9,6 +11,12 @@
 // 90
 // 80
 
-let discount = 0.1;
+let discount = 0.2;
+
+function priceWithDiscount(price) {
+    total = price - (price * discount) 
+    return total
+}
+console.log(priceWithDiscount(100))
 
 // your code
