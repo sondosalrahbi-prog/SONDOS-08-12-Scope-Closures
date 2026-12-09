@@ -17,12 +17,26 @@
 
 // your code
 
+function makeList() {
+    let list = [];
 
-function makeList(){
     return {
-        add: (item)=> {},
-        count:()=>{},
-        getAll:()=>{}
-
-    }
+        add: (item) => list.push(item),
+        count: () => list.length,
+        getAll: () => list.slice()
+    };
 }
+
+const shoppingList = makeList();
+
+shoppingList.add("Milk");
+shoppingList.add("Bread");
+
+console.log(shoppingList.count());
+
+const copy = shoppingList.getAll();
+
+copy.push("Eggs");
+
+console.log(shoppingList.count());
+console.log(shoppingList.getAll());
