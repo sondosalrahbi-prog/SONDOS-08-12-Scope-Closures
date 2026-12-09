@@ -20,4 +20,4 @@ function longerThan(length) {
     }
 
 console.log(words.filter(longerThan(3)))
-console.log(words.filter(longerThan(2)))
+console.log(words.filter(longerThan(5)))
